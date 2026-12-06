@@ -1,0 +1,6 @@
+{
+  "name": "secp256k1 Research & Recovery Lab",
+  "description": "Autonomous cryptographic mathematics and elliptic curve secp256k1 research laboratory with exact BigInt arithmetic, discrete logarithm benchmarks, ECDSA vulnerability analysis, and formal verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

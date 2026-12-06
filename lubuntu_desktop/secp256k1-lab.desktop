@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=secp256k1 Research & Recovery Lab
+Comment=Autonomous Cryptographic Mathematics and Elliptic Curve Research Platform
+Exec=EXEC_PATH_PLACEHOLDER
+Icon=utilities-terminal
+Terminal=false
+Categories=Science;Math;Development;
+StartupNotify=true
